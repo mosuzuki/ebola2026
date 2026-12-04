@@ -1,9 +1,9 @@
 checked_at_utc,organization,kind,status,change_status,title,source_url,content_hash,error
-2026-12-04T07:53:32.009177+00:00,WHO,response,200,changed,Ebola outbreak - DRC 2026,https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026,14720c7c3f2b0eea7f960db9e272eb3fa283b773799491abb2127d8fe1f40a3c,
-2026-12-04T07:53:32.573593+00:00,WHO,response,200,changed,Disease Outbreak News,https://www.who.int/emergencies/disease-outbreak-news,0b9b458b4398c2f119bfc472dcffe9974ada708ff8031410d935a76595bb7a39,
-2026-12-04T07:53:34.316598+00:00,ECDC,response,200,changed,Ebola disease: Multi-country outbreak 2026,https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda,907a176310e714ad4c41fa9fec324e7feaf173eb8dc8a0d55fedf2c82c2416f2,
-2026-12-04T07:53:34.487785+00:00,CDC,response,200,changed,Ebola Outbreak: Current Situation | Ebola | CDC,https://www.cdc.gov/ebola/situation-summary/index.html,8de2e707f6f1d46fa0fcb598868e9aa196901721d61ea09f350b561dd43ffe96,
-2026-12-04T07:53:36.280284+00:00,Africa CDC,response,200,unchanged,News – Africa CDC,https://africacdc.org/news/,86d5725585d2d9726e4306afca767737f6f37e87d5b1d2dfd1e06f5d8943fc8b,
-2026-12-04T07:53:37.292687+00:00,MSF,response,200,unchanged,Latest MSF contents,https://www.msf.org/latest,77933ebc8201069111aa298f3e4a0bdf6ba1063c44e735ca43fcd590ced65612,
-2026-12-04T07:53:38.235360+00:00,CEPI,rd,200,unchanged,News,https://cepi.net/news,269a806c57777c020cf3b232abdd6f6c51408e283747f1311eae0807f7c06823,
-2026-12-04T07:53:39.041573+00:00,Gavi,rd,fetch_error,error,,https://www.gavi.org/news/media-room,,<HTTPError 404: 'Not Found'>
+2026-12-04T20:47:06.577955+00:00,WHO,response,200,unchanged,Ebola outbreak - DRC 2026,https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026,14720c7c3f2b0eea7f960db9e272eb3fa283b773799491abb2127d8fe1f40a3c,
+2026-12-04T20:47:06.810234+00:00,WHO,response,200,unchanged,Disease Outbreak News,https://www.who.int/emergencies/disease-outbreak-news,0b9b458b4398c2f119bfc472dcffe9974ada708ff8031410d935a76595bb7a39,
+2026-12-04T20:47:07.350200+00:00,ECDC,response,200,unchanged,Ebola disease: Multi-country outbreak 2026,https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda,907a176310e714ad4c41fa9fec324e7feaf173eb8dc8a0d55fedf2c82c2416f2,
+2026-12-04T20:47:07.519386+00:00,CDC,response,200,changed,Ebola Outbreak: Current Situation | Ebola | CDC,https://www.cdc.gov/ebola/situation-summary/index.html,51c6f22524f9ae904340cc89c5311d371923b8337e06d49d62f75f0f3685a4c6,
+2026-12-04T20:47:09.052792+00:00,Africa CDC,response,200,unchanged,News – Africa CDC,https://africacdc.org/news/,86d5725585d2d9726e4306afca767737f6f37e87d5b1d2dfd1e06f5d8943fc8b,
+2026-12-04T20:47:09.792229+00:00,MSF,response,200,unchanged,Latest MSF contents,https://www.msf.org/latest,77933ebc8201069111aa298f3e4a0bdf6ba1063c44e735ca43fcd590ced65612,
+2026-12-04T20:47:10.917884+00:00,CEPI,rd,200,unchanged,News,https://cepi.net/news,269a806c57777c020cf3b232abdd6f6c51408e283747f1311eae0807f7c06823,
+2026-12-04T20:47:11.376103+00:00,Gavi,rd,fetch_error,error,,https://www.gavi.org/news/media-room,,<HTTPError 404: 'Not Found'>
