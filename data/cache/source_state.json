@@ -1,6 +1,6 @@
 {
   "https://africacdc.org/news/": {
-    "checked_at_utc": "2026-12-11T15:00:13.459472+00:00",
+    "checked_at_utc": "2026-12-12T09:30:15.432682+00:00",
     "content_type": "text/html; charset=UTF-8",
     "description": "Press releases and media from Africa CDC",
     "sha256": "86d5725585d2d9726e4306afca767737f6f37e87d5b1d2dfd1e06f5d8943fc8b",
@@ -10,17 +10,17 @@
     "url": "https://africacdc.org/news/"
   },
   "https://cepi.net/news": {
-    "checked_at_utc": "2026-12-11T15:00:16.086355+00:00",
+    "checked_at_utc": "2026-12-12T09:30:18.098141+00:00",
     "content_type": "text/html",
     "description": "Keep up-to-date on the latest announcements and updates from CEPI and our global partners.",
-    "sha256": "b9b5e7ad40f0cbd814c779003a6e4007062a883a83ef3969ef57ad128cbf273b",
-    "snippet": "News Desktop Navigation Loading... Mobile Navigation Loading... Mobile Search Loading... Desktop Search Loading... Discover the latest CEPI news Keep up-to-date on the latest announcements and updates from CEPI and our global partners. Search Latest News Filters Search News Bundibugyo ebolavirus vaccine trial in DRC expands to include Moderna’s investigational candidate mRNA-1469, Moderna’s investigational vaccine candidate against Bundibugyo virus, has now entered the Tumaini trial 8 Dec 2026 Read more Arrow 8 Dec 2026 News First vaccine designed for Bundibugyo ebolavirus begins efficacy testing in DRC Read more 30 Nov 2026 Blog Roadmap to accelerate access to Bundibugyo virus vaccines publ",
+    "sha256": "933e0446eabbb8f1c40cd45c6beb92c282c13c47c17815097ca8cfb0ce40f358",
+    "snippet": "News Desktop Navigation Loading... Mobile Navigation Loading... Mobile Search Loading... Desktop Search Loading... Discover the latest CEPI news Keep up-to-date on the latest announcements and updates from CEPI and our global partners. Search Latest News Filters Search News Government of Japan commits ¥41.08 billion/ US$260 million to CEPI to strengthen global protection against future pandemics Japan, a founding member of CEPI, renews its support as the Coalition prepares to launch CEPI 3.0, its five-year strategy for 2027-2031 12 Dec 2026 Read more Arrow 12 Dec 2026 News Bundibugyo ebolavirus vaccine trial in DRC expands to include Moderna’s investigational candidate Read more 8 Dec 2026 N",
     "status": "200",
     "title": "News",
     "url": "https://cepi.net/news"
   },
   "https://www.cdc.gov/ebola/situation-summary/index.html": {
-    "checked_at_utc": "2026-12-11T15:00:11.628671+00:00",
+    "checked_at_utc": "2026-12-12T09:30:13.316228+00:00",
     "content_type": "text/html",
     "description": "Learn about the current outbreak of Ebola disease affecting DRC and Uganda.",
     "sha256": "89bb696d241b0c4cd6995fd89a7daecd08dbbdc492a650b3d1893f8c6993e7a7",
@@ -30,7 +30,7 @@
     "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
   },
   "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda": {
-    "checked_at_utc": "2026-12-11T15:00:11.432626+00:00",
+    "checked_at_utc": "2026-12-12T09:30:13.175197+00:00",
     "content_type": "text/html; charset=utf-8",
     "description": "Since May 2026, an Ebola virus disease outbreak caused by Bundibugyo virus has been ongoing in the Democratic Republic of the Congo (DRC).",
     "sha256": "d37af87abe62a92ba95c55baea6b1468c47b753c90212f43e04bbe7b7e83e85b",
@@ -41,7 +41,7 @@
   },
   "https://www.gavi.org/news/media-room": {},
   "https://www.msf.org/latest": {
-    "checked_at_utc": "2026-12-11T15:00:15.188815+00:00",
+    "checked_at_utc": "2026-12-12T09:30:16.616809+00:00",
     "content_type": "text/html; charset=UTF-8",
     "description": "Discover all our latest news, stories and publications. Use the filter to get to the content you're looking for.",
     "sha256": "77933ebc8201069111aa298f3e4a0bdf6ba1063c44e735ca43fcd590ced65612",
@@ -51,7 +51,7 @@
     "url": "https://www.msf.org/latest"
   },
   "https://www.who.int/emergencies/disease-outbreak-news": {
-    "checked_at_utc": "2026-12-11T15:00:10.070366+00:00",
+    "checked_at_utc": "2026-12-12T09:30:11.758891+00:00",
     "content_type": "text/html; charset=utf-8",
     "description": "WHO provides the latest disease outbreak news, offering information on confirmed public health emergencies or events of potential concern.",
     "sha256": "874ab17565690d93997bafa490fbe688124a862769f991cd1c32bcc6d96f9ad5",
@@ -61,7 +61,7 @@
     "url": "https://www.who.int/emergencies/disease-outbreak-news"
   },
   "https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026": {
-    "checked_at_utc": "2026-12-11T15:00:08.906231+00:00",
+    "checked_at_utc": "2026-12-12T09:30:11.377251+00:00",
     "content_type": "text/html; charset=utf-8",
     "description": "",
     "sha256": "fd6ebcdf446cf06533879a6aa33554e8e7232ee7a3cecd6280b80803f1754803",
