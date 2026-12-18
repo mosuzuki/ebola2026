@@ -1,6 +1,6 @@
 {
   "https://africacdc.org/news/": {
-    "checked_at_utc": "2026-12-17T22:01:42.210697+00:00",
+    "checked_at_utc": "2026-12-18T05:17:46.973934+00:00",
     "content_type": "text/html; charset=UTF-8",
     "description": "Press releases and media from Africa CDC",
     "sha256": "86d5725585d2d9726e4306afca767737f6f37e87d5b1d2dfd1e06f5d8943fc8b",
@@ -10,7 +10,7 @@
     "url": "https://africacdc.org/news/"
   },
   "https://cepi.net/news": {
-    "checked_at_utc": "2026-12-17T22:01:44.916114+00:00",
+    "checked_at_utc": "2026-12-18T05:17:48.873232+00:00",
     "content_type": "text/html",
     "description": "Keep up-to-date on the latest announcements and updates from CEPI and our global partners.",
     "sha256": "6c5cfc7fd1a914cf6e94ef544971623366ca30461d592634f7af0ce160efb347",
@@ -20,7 +20,7 @@
     "url": "https://cepi.net/news"
   },
   "https://www.cdc.gov/ebola/situation-summary/index.html": {
-    "checked_at_utc": "2026-12-17T22:01:40.049972+00:00",
+    "checked_at_utc": "2026-12-18T05:17:45.146553+00:00",
     "content_type": "text/html",
     "description": "Learn about the current outbreak of Ebola disease affecting DRC and Uganda.",
     "sha256": "503a866241461d912abc6f2875fb189091ddb1e1d2f2dbbd75f2313665b2b357",
@@ -30,7 +30,7 @@
     "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
   },
   "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda": {
-    "checked_at_utc": "2026-12-17T22:01:39.835800+00:00",
+    "checked_at_utc": "2026-12-18T05:17:44.374858+00:00",
     "content_type": "text/html; charset=utf-8",
     "description": "Since May 2026, an Ebola virus disease outbreak caused by Bundibugyo virus has been ongoing in the Democratic Republic of the Congo (DRC).",
     "sha256": "d37af87abe62a92ba95c55baea6b1468c47b753c90212f43e04bbe7b7e83e85b",
@@ -41,27 +41,27 @@
   },
   "https://www.gavi.org/news/media-room": {},
   "https://www.msf.org/latest": {
-    "checked_at_utc": "2026-12-17T22:01:43.428162+00:00",
+    "checked_at_utc": "2026-12-18T05:17:47.863668+00:00",
     "content_type": "text/html; charset=UTF-8",
     "description": "Discover all our latest news, stories and publications. Use the filter to get to the content you're looking for.",
-    "sha256": "77933ebc8201069111aa298f3e4a0bdf6ba1063c44e735ca43fcd590ced65612",
-    "snippet": "Latest MSF contents Skip to main content Menu Close button English en Arrow icon Choose language English عربي Médecins Sans Frontières Work With MSF MSF websites Close button English en Arrow icon Choose language English عربي About us What We Do Where we work Resources Latest Donate Donate Back to main menu About Us Who We Are Learn about our mission, our charter and principles, and who we are. Learn more Who We Are How we work See what triggers an intervention and how supply and logistics allow our teams to respond quickly. Learn more How we work How we're run Discover our governance and what it means to be an association. Find a quick visual guide to our offices around the world. Learn mor",
+    "sha256": "1c1603475844e0cf947db8e5a83fae48693f6197ffcd36a15eb3ea78d5b81858",
+    "snippet": "Latest MSF contents Skip to main content Menu Close button English en Arrow icon Choose language English عربي Médecins Sans Frontières Work With MSF MSF websites Close button English en Arrow icon Choose language English عربي About us What We Do Where we work Resources Latest Donate Back to main menu About Us Who We Are Learn about our mission, our charter and principles, and who we are. Learn more Who We Are How we work See what triggers an intervention and how supply and logistics allow our teams to respond quickly. Learn more How we work How we're run Discover our governance and what it means to be an association. Find a quick visual guide to our offices around the world. Learn more How w",
     "status": "200",
     "title": "Latest MSF contents",
     "url": "https://www.msf.org/latest"
   },
   "https://www.who.int/emergencies/disease-outbreak-news": {
-    "checked_at_utc": "2026-12-17T22:01:39.108889+00:00",
+    "checked_at_utc": "2026-12-18T05:17:42.822851+00:00",
     "content_type": "text/html; charset=utf-8",
     "description": "WHO provides the latest disease outbreak news, offering information on confirmed public health emergencies or events of potential concern.",
-    "sha256": "4955f632fd29db2d2ba7acc6117be685270391ff4b6ce640ce62caab66f5650c",
+    "sha256": "5ffff18018426c7d10dec8e340cbcfe369fee9a92b20a42fa45958815328a143",
     "snippet": "Disease Outbreak News Skip to main content Regions World Health Organization Africa Americas Eastern Mediterranean Europe South-East Asia Western Pacific English العربية 中文 Français Русский Español Português Cancel Menu Health topics Countries Newsroom Emergencies Data About WHO Cancel English العربية 中文 Français Русский Español Português All topics Fact sheets Questions and answers Resources Multimedia Podcasts Publications Tools and toolkits All countries A B C D E F G H I J K L M N O P Q R S T U V W X Y Z Regions Africa Americas Eastern Mediterranean Europe South-East Asia Western Pacific WHO in countries Data by country Country presence Country cooperation strategies Country office profi",
     "status": "200",
     "title": "Disease Outbreak News",
     "url": "https://www.who.int/emergencies/disease-outbreak-news"
   },
   "https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026": {
-    "checked_at_utc": "2026-12-17T22:01:38.988217+00:00",
+    "checked_at_utc": "2026-12-18T05:17:42.693336+00:00",
     "content_type": "text/html; charset=utf-8",
     "description": "",
     "sha256": "d407753c11be77b3f089016366a02ff5d9e0633b9be4e422c8b11342c8e0cb37",
