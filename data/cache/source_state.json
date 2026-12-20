@@ -1,6 +1,6 @@
 {
   "https://africacdc.org/news/": {
-    "checked_at_utc": "2026-12-19T21:14:35.516526+00:00",
+    "checked_at_utc": "2026-12-20T12:09:14.303317+00:00",
     "content_type": "text/html; charset=UTF-8",
     "description": "Press releases and media from Africa CDC",
     "sha256": "86d5725585d2d9726e4306afca767737f6f37e87d5b1d2dfd1e06f5d8943fc8b",
@@ -10,7 +10,7 @@
     "url": "https://africacdc.org/news/"
   },
   "https://cepi.net/news": {
-    "checked_at_utc": "2026-12-20T04:56:00.653802+00:00",
+    "checked_at_utc": "2026-12-20T12:09:16.170450+00:00",
     "content_type": "text/html",
     "description": "Keep up-to-date on the latest announcements and updates from CEPI and our global partners.",
     "sha256": "6c5cfc7fd1a914cf6e94ef544971623366ca30461d592634f7af0ce160efb347",
@@ -20,7 +20,7 @@
     "url": "https://cepi.net/news"
   },
   "https://www.cdc.gov/ebola/situation-summary/index.html": {
-    "checked_at_utc": "2026-12-20T04:55:57.678295+00:00",
+    "checked_at_utc": "2026-12-20T12:09:12.514383+00:00",
     "content_type": "text/html",
     "description": "Learn about the current outbreak of Ebola disease affecting DRC and Uganda.",
     "sha256": "65ff358b443e906b2b654d51a4c25d999a1a1641011db4ed71314c825f345277",
@@ -30,7 +30,7 @@
     "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
   },
   "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda": {
-    "checked_at_utc": "2026-12-20T04:55:57.581943+00:00",
+    "checked_at_utc": "2026-12-20T12:09:11.880372+00:00",
     "content_type": "text/html; charset=utf-8",
     "description": "Since May 2026, an Ebola virus disease outbreak caused by Bundibugyo virus has been ongoing in the Democratic Republic of the Congo (DRC).",
     "sha256": "3798e805e80f67d88ec0c45c8acbf5ed4dfc3d262937a5d74c992411df2443e4",
@@ -41,7 +41,7 @@
   },
   "https://www.gavi.org/news/media-room": {},
   "https://www.msf.org/latest": {
-    "checked_at_utc": "2026-12-20T04:55:59.315535+00:00",
+    "checked_at_utc": "2026-12-20T12:09:15.030912+00:00",
     "content_type": "text/html; charset=UTF-8",
     "description": "Discover all our latest news, stories and publications. Use the filter to get to the content you're looking for.",
     "sha256": "77933ebc8201069111aa298f3e4a0bdf6ba1063c44e735ca43fcd590ced65612",
@@ -51,7 +51,7 @@
     "url": "https://www.msf.org/latest"
   },
   "https://www.who.int/emergencies/disease-outbreak-news": {
-    "checked_at_utc": "2026-12-20T04:55:56.874651+00:00",
+    "checked_at_utc": "2026-12-20T12:09:10.483453+00:00",
     "content_type": "text/html; charset=utf-8",
     "description": "WHO provides the latest disease outbreak news, offering information on confirmed public health emergencies or events of potential concern.",
     "sha256": "5ffff18018426c7d10dec8e340cbcfe369fee9a92b20a42fa45958815328a143",
@@ -61,7 +61,7 @@
     "url": "https://www.who.int/emergencies/disease-outbreak-news"
   },
   "https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026": {
-    "checked_at_utc": "2026-12-20T04:55:56.346178+00:00",
+    "checked_at_utc": "2026-12-20T12:09:10.219328+00:00",
     "content_type": "text/html; charset=utf-8",
     "description": "",
     "sha256": "d407753c11be77b3f089016366a02ff5d9e0633b9be4e422c8b11342c8e0cb37",
